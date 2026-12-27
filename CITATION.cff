@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or verification code, please cite it as below."
+title: "A zero-entropy C^1 diffeomorphism with expanding integral homology"
+type: software
+authors:
+  - family-names: "Peng"
+    given-names: "Qian"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - family-names: "Wu"
+    given-names: "Peiwei"
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+date-released: "2026-12-27"
+version: "1.0.0"
+repository-code: "https://github.com/zxcipo753/zero-entropy-c1-diffeomorphism-expanding-homology"
