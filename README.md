@@ -1,3 +1,5 @@
+Archive: https://doi.org/10.5281/zenodo.25678783 (Concept DOI: https://doi.org/10.5281/zenodo.25678782)
+
 # A zero-entropy C^1 diffeomorphism with expanding integral homology
 
 [Qian Peng](https://orcid.org/0009-0009-2486-2485) and [Peiwei Wu](https://orcid.org/0009-0008-3096-1669)  
